@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Lateef', serif;
+  font-weight: 500;
+  font-style: normal;
+	font-size: 20px;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+.extraLight {
+  font-family: 'Lateef', serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.light {
+  font-family: 'Lateef', serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.regular {
+  font-family: 'Lateef', serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.medium {
+  font-family: 'Lateef', serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.semibold {
+  font-family: 'Lateef', serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.bold {
+  font-family: 'Lateef', serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.extrabold {
+  font-family: 'Lateef', serif;
+  font-weight: 800;
+  font-style: normal;
+}
